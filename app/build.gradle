@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.wmgdg.android1deskclock'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.wmgdg.android1deskclock'
+        minSdk 1
+        targetSdk 1
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_7
+        targetCompatibility JavaVersion.VERSION_1_7
+    }
+}
